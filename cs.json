@@ -5,7 +5,7 @@
       { "type": "oneOf", "courses": [
           { "department" : "CS", "number": "2000"},
           { "department" : "CS", "number": "2001"}]
-      },
+      }
   ]
 
 }
